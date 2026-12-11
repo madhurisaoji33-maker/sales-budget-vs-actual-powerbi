@@ -6,8 +6,8 @@ A two-page Power BI dashboard that compares budgeted and actual sales revenue an
 
 ## Dashboard
 
-![Executive Summary](images/executive_summary.png)
-![Price, Volume & Mix Variance](images/price_volume_mix.png)
+![Executive Summary](executive_summary.png)
+![Price, Volume & Mix Variance](price_volume_mix.png)
 
 ## Key findings
 
